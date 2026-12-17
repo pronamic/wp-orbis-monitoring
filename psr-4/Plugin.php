@@ -77,6 +77,7 @@ final class Plugin {
 		$response_controller->setup();
 		( new AdminController( $file, $monitor_controller, $incident_controller ) )->setup();
 		( new SlackController() )->setup();
+		( new AbilitiesController( $settings_controller, $monitor_controller, $incident_controller, $response_controller ) )->setup();
 		( new TemplateController( $file, $incident_controller, $response_controller ) )->setup();
 
 		if ( \defined( 'WP_CLI' ) && \WP_CLI ) {

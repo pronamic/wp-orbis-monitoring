@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-30T09:15:00+00:00\n"
-"PO-Revision-Date: 2026-11-06T07:52:30+00:00\n"
+"PO-Revision-Date: 2026-12-17T14:15:59+00:00\n"
 "Language: nl_NL\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Poedit-SourceCharset: UTF-8\n"
@@ -16,8 +16,10 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: orbis-monitoring.php:11
+#: psr-4/AbilitiesController.php:76
 #: psr-4/SettingsController.php:122
 #: psr-4/SettingsController.php:123
+#: psr-4/SettingsController.php:131
 msgid "Orbis Monitoring"
 msgstr "Orbis Monitoring"
 
@@ -152,6 +154,197 @@ msgstr "Content Length"
 msgid "Content Type"
 msgstr "Content Type"
 
+#: psr-4/AbilitiesController.php:77
+msgid "Abilities for working with the monitors in Orbis, which check whether URLs respond as expected."
+msgstr "Abilities voor het werken met de monitors in Orbis, die controleren of URL's reageren zoals verwacht."
+
+#: psr-4/AbilitiesController.php:104
+msgid "HAL links of the monitor. Each link has an href and a title that describes what the link is for."
+msgstr "HAL-links van de monitor. Elke link heeft een href en een titel die beschrijft waar de link voor is."
+
+#: psr-4/AbilitiesController.php:112
+#: psr-4/AbilitiesController.php:337
+msgid "Orbis monitor ID (post ID)."
+msgstr "Orbis-monitor-ID (bericht-ID)."
+
+#: psr-4/AbilitiesController.php:116
+msgid "Title of the monitor."
+msgstr "Titel van de monitor."
+
+#: psr-4/AbilitiesController.php:120
+msgid "URL that the monitor checks, empty if not set."
+msgstr "URL die de monitor controleert, leeg als die niet is ingesteld."
+
+#: psr-4/AbilitiesController.php:124
+msgid "WordPress post status of the monitor, only published monitors are checked."
+msgstr "WordPress-berichtstatus van de monitor, alleen gepubliceerde monitors worden gecontroleerd."
+
+#: psr-4/AbilitiesController.php:128
+msgid "Whether the monitor is archived with Orbis Archiver, archived monitors are not checked."
+msgstr "Of de monitor is gearchiveerd met Orbis Archiver, gearchiveerde monitors worden niet gecontroleerd."
+
+#: psr-4/AbilitiesController.php:132
+msgid "Outcome of the checks: ok (the last check matched the expectations), pending (one or more checks in a row did not match the expectations, not enough to raise an alert), alert (enough checks in a row did not match the expectations, an alert is raised and an incident is open) or unknown (not checked yet, or not published)."
+msgstr "Uitkomst van de controles: ok (de laatste controle voldeed aan de verwachtingen), pending (een of meer controles op rij voldeden niet aan de verwachtingen, niet genoeg om een alarm te geven), alert (genoeg controles op rij voldeden niet aan de verwachtingen, er is een alarm gegeven en een incident is open) of unknown (nog niet gecontroleerd, of niet gepubliceerd)."
+
+#: psr-4/AbilitiesController.php:137
+msgid "Human readable label of the status."
+msgstr "Leesbaar label van de status."
+
+#: psr-4/AbilitiesController.php:140
+msgid "Date and time (UTC) the status changed, null if unknown."
+msgstr "Datum en tijd (UTC) waarop de status veranderde, null als die onbekend is."
+
+#: psr-4/AbilitiesController.php:143
+msgid "Date and time (UTC) of the last check, null if not checked yet."
+msgstr "Datum en tijd (UTC) van de laatste controle, null als er nog niet is gecontroleerd."
+
+#: psr-4/AbilitiesController.php:147
+msgid "Number of checks in a row that did not match the expectations."
+msgstr "Aantal controles op rij die niet aan de verwachtingen voldeden."
+
+#: psr-4/AbilitiesController.php:156
+msgid "Incident ID."
+msgstr "Incident-ID."
+
+#: psr-4/AbilitiesController.php:159
+msgid "Date and time (UTC) of the first check that did not match the expectations."
+msgstr "Datum en tijd (UTC) van de eerste controle die niet aan de verwachtingen voldeed."
+
+#: psr-4/AbilitiesController.php:162
+msgid "Date and time (UTC) the response matched the expectations again, null while the incident is open."
+msgstr "Datum en tijd (UTC) waarop de respons weer aan de verwachtingen voldeed, null zolang het incident open is."
+
+#: psr-4/AbilitiesController.php:166
+msgid "Human readable duration of the incident, open incidents are measured until now."
+msgstr "Leesbare duur van het incident, open incidenten worden tot nu gemeten."
+
+#: psr-4/AbilitiesController.php:169
+msgid "Date and time (UTC) of the last notification about the incident."
+msgstr "Datum en tijd (UTC) van de laatste melding over het incident."
+
+#: psr-4/AbilitiesController.php:173
+msgid "HTTP status code of the check that raised the alert, null if there was no response."
+msgstr "HTTP-statuscode van de controle die het alarm gaf, null als er geen respons was."
+
+#: psr-4/AbilitiesController.php:177
+msgid "Error message of the check that raised the alert, for example a timeout or DNS error."
+msgstr "Foutmelding van de controle die het alarm gaf, bijvoorbeeld een time-out of DNS-fout."
+
+#: psr-4/AbilitiesController.php:186
+msgid "Date and time (UTC) of the check."
+msgstr "Datum en tijd (UTC) van de controle."
+
+#: psr-4/AbilitiesController.php:190
+msgid "Whether the response matched the expectations."
+msgstr "Of de respons aan de verwachtingen voldeed."
+
+#: psr-4/AbilitiesController.php:194
+msgid "HTTP status code of the response, null if there was no response."
+msgstr "HTTP-statuscode van de respons, null als er geen respons was."
+
+#: psr-4/AbilitiesController.php:198
+msgid "Response time in seconds."
+msgstr "Responstijd in seconden."
+
+#: psr-4/AbilitiesController.php:202
+msgid "Error message, for example a timeout or DNS error."
+msgstr "Foutmelding, bijvoorbeeld een time-out of DNS-fout."
+
+#: psr-4/AbilitiesController.php:212
+msgid "Description / notes of the monitor."
+msgstr "Beschrijving / notities van de monitor."
+
+#: psr-4/AbilitiesController.php:216
+msgid "HTTP status code the response must have."
+msgstr "HTTP-statuscode die de respons moet hebben."
+
+#: psr-4/AbilitiesController.php:220
+msgid "Location header the response must have, for redirects, empty if not checked."
+msgstr "Location-header die de respons moet hebben, voor doorverwijzingen, leeg als die niet wordt gecontroleerd."
+
+#: psr-4/AbilitiesController.php:224
+msgid "Names of the custom HTTP headers sent with every check. The values are left out, they can contain credentials."
+msgstr "Namen van de aangepaste HTTP-headers die bij elke controle worden meegestuurd. De waarden zijn weggelaten, die kunnen inloggegevens bevatten."
+
+#: psr-4/AbilitiesController.php:229
+msgid "Number of checks in a row that must not match the expectations before an alert is raised."
+msgstr "Aantal controles op rij dat niet aan de verwachtingen moet voldoen voordat er een alarm wordt gegeven."
+
+#: psr-4/AbilitiesController.php:233
+msgid "Number of minutes between checks."
+msgstr "Aantal minuten tussen controles."
+
+#: psr-4/AbilitiesController.php:236
+msgid "The open incident, null if no alert is raised."
+msgstr "Het open incident, null als er geen alarm is gegeven."
+
+#: psr-4/AbilitiesController.php:244
+msgid "Recent incidents, newest first."
+msgstr "Recente incidenten, nieuwste eerst."
+
+#: psr-4/AbilitiesController.php:249
+msgid "Recent checks, newest first."
+msgstr "Recente controles, nieuwste eerst."
+
+#: psr-4/AbilitiesController.php:267
+msgid "Search monitors"
+msgstr "Monitors zoeken"
+
+#: psr-4/AbilitiesController.php:268
+msgid "Searches the monitors in Orbis. A monitor checks a URL periodically and compares the response with the expectations (HTTP status code and, for redirects, the location). The status of a monitor is the outcome of its checks: ok, pending, alert or unknown. A deviation is not necessarily an outage, so describe what the monitor saw instead of claiming that a website is online or offline. Without a search term all monitors are returned, ordered by title. Archived monitors are left out by default. Use the get-monitor ability for the expectations, incidents and recent checks of a monitor."
+msgstr "Zoekt de monitors in Orbis. Een monitor controleert periodiek een URL en vergelijkt de respons met de verwachtingen (HTTP-statuscode en, bij doorverwijzingen, de location). De status van een monitor is de uitkomst van de controles: ok, pending, alert of unknown. Een afwijking is niet per se een storing, beschrijf dus wat de monitor zag in plaats van te beweren dat een website online of offline is. Zonder zoekterm worden alle monitors teruggegeven, gesorteerd op titel. Gearchiveerde monitors worden standaard weggelaten. Gebruik de get-monitor-ability voor de verwachtingen, incidenten en recente controles van een monitor."
+
+#: psr-4/AbilitiesController.php:276
+msgid "Search term, matched against the title and the description of the monitor."
+msgstr "Zoekterm, vergeleken met de titel en de beschrijving van de monitor."
+
+#: psr-4/AbilitiesController.php:280
+msgid "Only return monitors with this status."
+msgstr "Alleen monitors met deze status teruggeven."
+
+#: psr-4/AbilitiesController.php:285
+msgid "Whether to return the monitors that are not archived (no), only the archived monitors (yes) or both (all)."
+msgstr "Of de monitors die niet zijn gearchiveerd (no), alleen de gearchiveerde monitors (yes) of beide (all) worden teruggegeven."
+
+#: psr-4/AbilitiesController.php:291
+msgid "Maximum number of monitors to return."
+msgstr "Maximaal aantal monitors om terug te geven."
+
+#: psr-4/AbilitiesController.php:298
+msgid "Page of results to return."
+msgstr "Pagina met resultaten om terug te geven."
+
+#: psr-4/AbilitiesController.php:329
+msgid "Get monitor"
+msgstr "Monitor ophalen"
+
+#: psr-4/AbilitiesController.php:330
+msgid "Returns the details of a single monitor by its ID (id of the search-monitors ability): the URL, the expectations the response is compared with, the status, the open incident, recent incidents and recent checks. The status is the outcome of the checks: a deviation, such as an unexpected status code, is not necessarily an outage, so describe what the monitor saw instead of claiming that a website is online or offline."
+msgstr "Geeft de details van een enkele monitor op basis van de ID (id van de search-monitors-ability): de URL, de verwachtingen waarmee de respons wordt vergeleken, de status, het open incident, recente incidenten en recente controles. De status is de uitkomst van de controles: een afwijking, zoals een onverwachte statuscode, is niet per se een storing, beschrijf dus wat de monitor zag in plaats van te beweren dat een website online of offline is."
+
+#: psr-4/AbilitiesController.php:342
+msgid "Maximum number of recent incidents to return."
+msgstr "Maximaal aantal recente incidenten om terug te geven."
+
+#: psr-4/AbilitiesController.php:349
+msgid "Maximum number of recent checks to return."
+msgstr "Maximaal aantal recente controles om terug te geven."
+
+#. translators: %d: monitor ID
+#: psr-4/AbilitiesController.php:462
+#, php-format
+msgid "Monitor %d not found."
+msgstr "Monitor %d niet gevonden."
+
+#: psr-4/AbilitiesController.php:503
+msgid "Orbis page of this monitor, with the status, incidents and recent checks."
+msgstr "Orbis-pagina van deze monitor, met de status, incidenten en recente controles."
+
+#: psr-4/AbilitiesController.php:512
+msgid "WordPress admin page to edit this monitor."
+msgstr "WordPress-beheerpagina om deze monitor te bewerken."
+
 #: psr-4/AdminController.php:55
 #: templates/monitor-details.php:25
 msgid "Monitor Details"
@@ -278,98 +471,99 @@ msgstr "Geen monitors gevonden in prullenbak."
 msgid "Websites and URLs that are periodically checked for the expected response."
 msgstr "Websites en URL's die periodiek worden gecontroleerd op de verwachte reactie."
 
-#: psr-4/SettingsController.php:205
-msgid "General"
-msgstr "Algemeen"
-
-#: psr-4/SettingsController.php:212
-msgid "User Agent"
-msgstr "User agent"
-
-#: psr-4/SettingsController.php:223
-msgid "Check Interval"
-msgstr "Controle-interval"
-
-#: psr-4/SettingsController.php:234
-msgid "Timeout"
-msgstr "Time-out"
-
-#: psr-4/SettingsController.php:245
-msgid "Notifications"
-msgstr "Notificaties"
-
-#: psr-4/SettingsController.php:252
-msgid "Failure Threshold"
-msgstr "Foutdrempel"
-
-#: psr-4/SettingsController.php:263
-msgid "Reminder Interval"
-msgstr "Herinneringsinterval"
-
-#: psr-4/SettingsController.php:274
-msgid "Data"
-msgstr "Gegevens"
-
-#: psr-4/SettingsController.php:281
-msgid "Response Retention"
-msgstr "Bewaartermijn responses"
-
-#: psr-4/SettingsController.php:301
+#: psr-4/SettingsController.php:132
+#: psr-4/SettingsController.php:310
 msgid "Settings"
 msgstr "Instellingen"
 
+#: psr-4/SettingsController.php:214
+msgid "General"
+msgstr "Algemeen"
+
+#: psr-4/SettingsController.php:221
+msgid "User Agent"
+msgstr "User agent"
+
+#: psr-4/SettingsController.php:232
+msgid "Check Interval"
+msgstr "Controle-interval"
+
+#: psr-4/SettingsController.php:243
+msgid "Timeout"
+msgstr "Time-out"
+
+#: psr-4/SettingsController.php:254
+msgid "Notifications"
+msgstr "Notificaties"
+
+#: psr-4/SettingsController.php:261
+msgid "Failure Threshold"
+msgstr "Foutdrempel"
+
+#: psr-4/SettingsController.php:272
+msgid "Reminder Interval"
+msgstr "Herinneringsinterval"
+
+#: psr-4/SettingsController.php:283
+msgid "Data"
+msgstr "Gegevens"
+
+#: psr-4/SettingsController.php:290
+msgid "Response Retention"
+msgstr "Bewaartermijn responses"
+
 #. translators: %s: default user agent
-#: psr-4/SettingsController.php:354
+#: psr-4/SettingsController.php:363
 #, php-format
 msgid "The user agent used for the monitor requests. Leave empty to use the default user agent: %s"
 msgstr "De user agent die gebruikt wordt voor de monitorverzoeken. Laat leeg om de standaard user agent te gebruiken: %s"
 
 #. translators: %s: link to list of the latest browser user agents
-#: psr-4/SettingsController.php:365
+#: psr-4/SettingsController.php:374
 #, php-format
 msgid "Tip: some websites or firewalls block or treat unknown bots differently. You can also simulate a widely used web browser, see for example %s."
 msgstr "Tip: sommige websites of firewalls blokkeren onbekende bots of behandelen ze anders. Je kunt ook simuleren dat je een veelgebruikte webbrowser bent, zie bijvoorbeeld %s."
 
-#: psr-4/SettingsController.php:366
+#: psr-4/SettingsController.php:375
 msgid "the latest user agents"
 msgstr "de nieuwste user agents"
 
 #. translators: %s: user agent of the current visitor
-#: psr-4/SettingsController.php:379
+#: psr-4/SettingsController.php:388
 #, php-format
 msgid "Your current user agent is: %s"
 msgstr "Je huidige user agent is: %s"
 
-#: psr-4/SettingsController.php:399
-#: psr-4/SettingsController.php:455
+#: psr-4/SettingsController.php:408
+#: psr-4/SettingsController.php:464
 msgid "minutes"
 msgstr "minuten"
 
-#: psr-4/SettingsController.php:404
+#: psr-4/SettingsController.php:413
 msgid "The number of minutes between two checks of a monitor. Each check is an Action Scheduler action, so a longer interval reduces the load on the server."
 msgstr "Het aantal minuten tussen twee controles van een monitor. Elke controle is een Action Scheduler-actie, dus een langer interval verlaagt de belasting van de server."
 
-#: psr-4/SettingsController.php:418
+#: psr-4/SettingsController.php:427
 msgid "seconds"
 msgstr "seconden"
 
-#: psr-4/SettingsController.php:423
+#: psr-4/SettingsController.php:432
 msgid "The maximum number of seconds to wait for a response. A check that takes longer counts as a failed check. A short timeout keeps the queue moving when a site responds slowly."
 msgstr "Het maximale aantal seconden dat op een response wordt gewacht. Een check die langer duurt, telt als mislukte check. Met een korte time-out blijft de wachtrij doorlopen als een site traag reageert."
 
-#: psr-4/SettingsController.php:441
+#: psr-4/SettingsController.php:450
 msgid "The number of failed checks in a row before an alert is raised and a notification is sent. A single hiccup does not trigger a notification. The time until an alert is raised is about this number multiplied by the check interval."
 msgstr "Het aantal mislukte controles op rij voordat er alarm wordt geslagen en er een notificatie wordt verstuurd. Eén enkele hapering leidt niet tot een notificatie. De tijd tot er alarm wordt geslagen is ongeveer dit aantal vermenigvuldigd met het controle-interval."
 
-#: psr-4/SettingsController.php:460
+#: psr-4/SettingsController.php:469
 msgid "Send a reminder while an alert is still open. Use 0 to only send a notification when the alert is raised and when it is resolved."
 msgstr "Verstuur een herinnering zolang een alarm nog openstaat. Gebruik 0 om alleen een notificatie te versturen wanneer er alarm wordt geslagen en wanneer het alarm is opgelost."
 
-#: psr-4/SettingsController.php:474
+#: psr-4/SettingsController.php:483
 msgid "days"
 msgstr "dagen"
 
-#: psr-4/SettingsController.php:479
+#: psr-4/SettingsController.php:488
 msgid "The number of days to keep the response of each individual check. Hourly summaries of the response times are kept indefinitely."
 msgstr "Het aantal dagen dat de response van elke afzonderlijke check wordt bewaard. Samenvattingen van de responstijden per uur worden onbeperkt bewaard."
 
