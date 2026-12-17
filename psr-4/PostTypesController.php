@@ -62,6 +62,22 @@ final class PostTypesController {
 				],
 				'menu_icon'          => 'dashicons-sos',
 				'capability_type'    => 'post',
+				/**
+				 * Monitors are archived instead of deleted, deleting a monitor post
+				 * (also moving it to the trash) is not allowed for anyone.
+				 *
+				 * The `do_not_allow` capability is denied by `map_meta_cap()` for
+				 * every user, including super admins on multisite.
+				 *
+				 * @link https://developer.wordpress.org/reference/functions/map_meta_cap/
+				 */
+				'map_meta_cap'       => true,
+				'capabilities'       => [
+					'delete_posts'           => 'do_not_allow',
+					'delete_private_posts'   => 'do_not_allow',
+					'delete_published_posts' => 'do_not_allow',
+					'delete_others_posts'    => 'do_not_allow',
+				],
 				'has_archive'        => true,
 				'show_in_rest'       => true,
 				'rest_base'          => 'orbis/monitors',
